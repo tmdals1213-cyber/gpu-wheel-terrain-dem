@@ -1,0 +1,51 @@
+{
+  "upstream_url": "https://github.com/projectchrono/DEM-Engine",
+  "upstream_revision": "0f159620466d956b1a064b87688477e691f2abe5",
+  "solver_version": "3.2.0",
+  "upstream_license": "BSD-3-Clause",
+  "modified_upstream_solver": false,
+  "source_mapping": [
+    {
+      "source": "drive_model.py",
+      "destination": "src/drive_model.py",
+      "source_sha256": "20d8c59ab28ac132bee4dc4d449f785403b34285b72e0a2c44e0c98118f00c97"
+    },
+    {
+      "source": "terrain_state.py",
+      "destination": "src/terrain_state.py",
+      "source_sha256": "2a92b4521c006dcdb7fefc133a705027f3452371f6c672368e722f93cb2675ca"
+    },
+    {
+      "source": "run_drive.py",
+      "destination": "src/run_drive.py",
+      "source_sha256": "b23e571db3f3da0e080ddbfcb3a446d1ff95dd880c4b1910ee3466ee25c6c028"
+    },
+    {
+      "source": "verify_drive.py",
+      "destination": "src/verify_drive.py",
+      "source_sha256": "d05a365b8ed6506bc1012847a69df85433094fac061b3bd4440406ea414e19d1"
+    },
+    {
+      "source": "prepare_weekend.py",
+      "destination": "src/generate_wheels.py",
+      "source_sha256": "8a0a0e4e6e2a83d08c3db020083bfc2999b26666a8e138e5c6217066471fed54"
+    },
+    {
+      "source": "prepare_drive_surface.py",
+      "destination": "src/prepare_drive_surface.py",
+      "source_sha256": "6610a450ad485d46cd9633d21cc4a68134d586db2a8c7f10949e762f0a1376ba"
+    },
+    {
+      "source": "render_vehicle_story.py",
+      "destination": "src/render_vehicle_story.py",
+      "source_sha256": "e18d89b85683bca0a59c86e2f769c807c11ac1802e3de64b2d121e1f793351ee"
+    },
+    {
+      "source": "prepare_vehicle_story.py",
+      "destination": "src/prepare_vehicle_story.py",
+      "source_sha256": "cf9e2c64d73b76ca1515d81bb10d4b4fd663db90505be49a4ba5e5d82535a65a"
+    }
+  ],
+  "original_workflow": "Linux/WSL, one NVIDIA GPU",
+  "publication_scope": "Code and input geometry only; no simulation output or media"
+}

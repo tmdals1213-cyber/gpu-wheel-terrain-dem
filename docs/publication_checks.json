@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "gpu_runs_started": false,
+  "checks": [
+    "All public Python files parse",
+    "All three procedural wheel meshes match the original input meshes",
+    "All three case dry-runs resolve their shared-bed command without importing DEME",
+    "Force-history replay matches the original motion arrays for all three final cases",
+    "No workstation path, server address, token prefix or private-key marker found in allowlisted package"
+  ],
+  "limitations": [
+    "No fresh GPU solver run performed for publication",
+    "VTK rendering not rerun during publication"
+  ]
+}

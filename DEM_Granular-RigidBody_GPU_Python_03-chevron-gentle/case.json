@@ -1,0 +1,54 @@
+{
+  "name": "03_chevron_gentle",
+  "shape": "chevron",
+  "protocol": "gentle",
+  "grain_mm": 8,
+  "drive_duration_s": 3.0,
+  "load_settle_s": 0.6,
+  "dt_s": 1.25e-06,
+  "sample_interval_s": 0.01,
+  "bin_size_m": 0.08,
+  "contact_update_frequency": 40,
+  "seed": 20261211,
+  "contact_mesh": "geometry/weekend_chevron.obj",
+  "generated_bed": "runs/bed_08",
+  "physical_model": {
+    "vehicle_mass_kg": 81.54943934760448,
+    "quarter_translational_mass_kg": 20.38735983690112,
+    "physical_wheel_mass_kg": 10.19367991845056,
+    "wheel_spin_inertia_kg_m2": 0.31855249745158,
+    "nominal_wheel_load_N": 200.0,
+    "gravity_m_s2": 9.81,
+    "wheel_radius_m": 0.25,
+    "motor_stall_torque_Nm": 30.0,
+    "motor_no_load_rad_s": 1.6,
+    "maximum_mechanical_power_per_wheel_W": 12.0,
+    "torque_command_ramp_s": {
+      "gentle": 1.5,
+      "rapid": 0.1
+    },
+    "equations": [
+      "(M/4) x_ddot = Fx_contact",
+      "(M/4) z_ddot = Fz_contact - (M/4) g",
+      "Iw omega_dot = torque_motor + torque_contact_y",
+      "vehicle Fx = 4 Fx_contact"
+    ],
+    "assumptions": [
+      "Four identical wheel loads and statistically identical independent ground patches",
+      "Straight driving; lateral motion, chassis pitch/roll/yaw are constrained",
+      "Rigid wheels; no pneumatic tire deformation or suspension model",
+      "No rear-wheel interaction with the front-wheel rut",
+      "Terrestrial illustrative parameters; not a calibrated VIPER product model"
+    ]
+  },
+  "materials": {
+    "grain_density_kg_m3": 2600.0,
+    "material_E_Pa": 1000000000.0,
+    "material_nu": 0.3,
+    "soil_mu": 0.5,
+    "wheel_soil_mu": 0.8,
+    "soil_CoR": 0.4,
+    "wheel_soil_CoR": 0.6,
+    "rolling_friction": 0.01
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "shape": "smooth",
+    "mesh": "geometry\\weekend_smooth.obj",
+    "triangles": 512,
+    "vertices": 258,
+    "closed_manifold": true,
+    "consistent_winding": true,
+    "volume_m3": 0.039254139461934415,
+    "min_triangle_area_m2": 0.0012270614261456077,
+    "outer_radius_m": 0.25,
+    "width_m": 0.2,
+    "rib_height_m": 0,
+    "rib_count": 0,
+    "sha256": "32bd9f1a1f4a444fab9c2d7a2acf3c8ac52ce6b00a8de83c58d0e88ea46ff45d",
+    "construction": "Positive single-valued radial surface with closed end caps; no self-intersections by construction."
+  },
+  {
+    "shape": "straight",
+    "mesh": "geometry\\weekend_straight.obj",
+    "triangles": 4608,
+    "vertices": 2306,
+    "closed_manifold": true,
+    "consistent_winding": true,
+    "volume_m3": 0.035543378818839726,
+    "min_triangle_area_m2": 7.20952874286039e-05,
+    "outer_radius_m": 0.25,
+    "width_m": 0.2,
+    "rib_height_m": 0.015,
+    "rib_count": 12,
+    "sha256": "3ff46e7a2aa4406cb27605a530f8f56a0f8ffa66b865ac837c49026ae1e9b27f",
+    "construction": "Positive single-valued radial surface with closed end caps; no self-intersections by construction."
+  },
+  {
+    "shape": "chevron",
+    "mesh": "geometry\\weekend_chevron.obj",
+    "triangles": 4608,
+    "vertices": 2306,
+    "closed_manifold": true,
+    "consistent_winding": true,
+    "volume_m3": 0.03554235669273754,
+    "min_triangle_area_m2": 7.20952874286039e-05,
+    "outer_radius_m": 0.25,
+    "width_m": 0.2,
+    "rib_height_m": 0.015,
+    "rib_count": 12,
+    "sha256": "9773e1b580ddb0b3bb8cf8087b10bd6c8c169e33ad63a181641763538a74662e",
+    "construction": "Positive single-valued radial surface with closed end caps; no self-intersections by construction."
+  }
+]

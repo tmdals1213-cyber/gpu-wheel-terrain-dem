@@ -1,0 +1,171 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 161,
+      "sha256": "d65221128bd325596b208525f3eee3c643d3cc084acdd006cc98a1bdcd58d207"
+    },
+    {
+      "path": "DEM_Granular-RigidBody_GPU_Python_01-smooth-rapid/case.json",
+      "bytes": 1710,
+      "sha256": "1a3f682bd3608da825d75952059ed7e3466a474bf6651605aa8c4773f0163289"
+    },
+    {
+      "path": "DEM_Granular-RigidBody_GPU_Python_01-smooth-rapid/README.md",
+      "bytes": 188,
+      "sha256": "67c4c6fecb9067f8923ba3f551a8f3cda8919bee68a64e3a112000f26403078d"
+    },
+    {
+      "path": "DEM_Granular-RigidBody_GPU_Python_02-chevron-rapid/case.json",
+      "bytes": 1713,
+      "sha256": "d59323d5ac163b48787c2be6ecbfa263aa0fd782b99ac8dfa857655e2ebce9ac"
+    },
+    {
+      "path": "DEM_Granular-RigidBody_GPU_Python_02-chevron-rapid/README.md",
+      "bytes": 190,
+      "sha256": "f3d4bb2de57c75d46483016768bf1ce74acfaccab79e642266e116e3b6b0a022"
+    },
+    {
+      "path": "DEM_Granular-RigidBody_GPU_Python_03-chevron-gentle/case.json",
+      "bytes": 1715,
+      "sha256": "4a861563d3d7387cb922814ca1a9f3fd119e0f6984a89a81898c237818d37c18"
+    },
+    {
+      "path": "DEM_Granular-RigidBody_GPU_Python_03-chevron-gentle/README.md",
+      "bytes": 192,
+      "sha256": "ae0e3fc79fe77976171d0a39872dd44e5ecab63c06a6e9009136a0bfef92e549"
+    },
+    {
+      "path": "docs/changes.md",
+      "bytes": 1137,
+      "sha256": "085c562d1eed7dc824e69c34b121638a614a4a59880dba919c0b9dc2b92f5ea7"
+    },
+    {
+      "path": "docs/method.md",
+      "bytes": 2778,
+      "sha256": "28bc29d27809a16aa39c9b295e3d1fd589b36c25631afb3db5667afbd784be34"
+    },
+    {
+      "path": "docs/publication_checks.json",
+      "bytes": 609,
+      "sha256": "0e2636ad62eeb6a4cf7d90095251be120ad6198844cbf33f5c3c0c4b69573951"
+    },
+    {
+      "path": "environment/original-linux-lock.txt",
+      "bytes": 183,
+      "sha256": "bd21c91d9a8580a9f01b942100e6e987f35dfb91cc22a6c65dfe7841877f3b7c"
+    },
+    {
+      "path": "geometry/geometry_report.json",
+      "bytes": 1760,
+      "sha256": "1392382aa85a433c635a14e2e03c05ce2dd73998f3102dc7df55b40c3240411a"
+    },
+    {
+      "path": "geometry/weekend_chevron.obj",
+      "bytes": 176909,
+      "sha256": "9773e1b580ddb0b3bb8cf8087b10bd6c8c169e33ad63a181641763538a74662e"
+    },
+    {
+      "path": "geometry/weekend_smooth.obj",
+      "bytes": 18430,
+      "sha256": "32bd9f1a1f4a444fab9c2d7a2acf3c8ac52ce6b00a8de83c58d0e88ea46ff45d"
+    },
+    {
+      "path": "geometry/weekend_straight.obj",
+      "bytes": 176909,
+      "sha256": "3ff46e7a2aa4406cb27605a530f8f56a0f8ffa66b865ac837c49026ae1e9b27f"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1530,
+      "sha256": "c63406ecd4ffbd061b9bb5cd79948a02e4270fab08e741509716734dffe09b20"
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 1047,
+      "sha256": "96adf1b9b2b88d9bce54aee49b98a5b0cf8c75c72e2aff0c989cd5c51e0d1c07"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 1911,
+      "sha256": "5205bbc69bffe87acddb64728beb4fbf4860e12ab3c554b0fac102104be923f7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4064,
+      "sha256": "53cbdab72548825baf421ae8ec0e29791118d4d240c9d3dbbbe58590af892ec4"
+    },
+    {
+      "path": "requirements-visualization.txt",
+      "bytes": 58,
+      "sha256": "efacd6759edf5af56b334cd044471cd348b0ac3abbd4287cb8fd2f7c0a0c1d6b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 35,
+      "sha256": "40f6f74b57e21604da14d51adb3c4c53610a3457277d8a5a8df26a3ddef0d420"
+    },
+    {
+      "path": "src/drive_model.py",
+      "bytes": 2660,
+      "sha256": "20d8c59ab28ac132bee4dc4d449f785403b34285b72e0a2c44e0c98118f00c97"
+    },
+    {
+      "path": "src/generate_wheels.py",
+      "bytes": 2868,
+      "sha256": "24620b2e97fe09fd5e2113c37730f1a07bf208ff5e6eff1977398596cbbdca27"
+    },
+    {
+      "path": "src/prepare_drive_surface.py",
+      "bytes": 3399,
+      "sha256": "cb646f2e8d1a008e074105a2180fd42cdf047a4c9a469aef730c57865b8a152e"
+    },
+    {
+      "path": "src/prepare_textures.py",
+      "bytes": 1459,
+      "sha256": "48679717a9d6162be075ee2d480ad89005425927354e2acc456ac1c05cb7626a"
+    },
+    {
+      "path": "src/prepare_vehicle_story.py",
+      "bytes": 4658,
+      "sha256": "a7ba863e043c9fb7d1450b3004e7def52ac335b28121ed2760973c6bf707fab5"
+    },
+    {
+      "path": "src/render_vehicle_story.py",
+      "bytes": 21337,
+      "sha256": "8491ddcf6e42965e9d6c4cdebcaefd4d231ff77039269a6ebd9d9c8f6589a7f4"
+    },
+    {
+      "path": "src/run_case.py",
+      "bytes": 1848,
+      "sha256": "053a3a6dce914e61b5b86a05e19e179f54dbb463c985e8584f23ad0817eae6bb"
+    },
+    {
+      "path": "src/run_drive.py",
+      "bytes": 22426,
+      "sha256": "45aa3c98455a2d20db88e9765819ae3078b5a9ecfd88f333a34399034912b352"
+    },
+    {
+      "path": "src/terrain_state.py",
+      "bytes": 1159,
+      "sha256": "2a92b4521c006dcdb7fefc133a705027f3452371f6c672368e722f93cb2675ca"
+    },
+    {
+      "path": "src/verify_drive.py",
+      "bytes": 2743,
+      "sha256": "3f3cbc6848ee070454a253a630b19080f5779f6943d7dc949950db83b2d57af3"
+    },
+    {
+      "path": "vendor/DEM-Engine/data/clumps/triangular_flat.csv",
+      "bytes": 174,
+      "sha256": "e4eb3d989baf687967991a4da1d0ed08bee815d1ca722aa7fc919a72bb54d545"
+    },
+    {
+      "path": "vendor/DEM-Engine/LICENSE.md",
+      "bytes": 2172,
+      "sha256": "2e383d9b7d9fd4770fb4a40fde95cb47940c3442182dfcc5cd57d4d009af82dd"
+    }
+  ],
+  "results_included": false,
+  "credentials_included": false
+}
